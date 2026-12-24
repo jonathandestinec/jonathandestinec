@@ -1,99 +1,92 @@
-# 👋 Hi, I'm Destine Jonathan
+<p>
+<a href="https://www.destine.dev"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/hero.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/hero.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/hero.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/hero.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/hero.svg">
+    <img src="assets/desktop/light/hero.svg" alt="Hi, I'm Destine. I build full stack applications and the automations behind them." width="100%" align="top">
+  </picture></a>
+</p>
 
-### Web Developer | Backend Enthusiast | Tech Explorer
+<p>
+<a href="https://www.destine.dev"><picture><source media="(max-width: 467px) and (prefers-color-scheme: dark)" srcset="assets/links/dark/portfolio-phone.svg"><source media="(max-width: 467px)" srcset="assets/links/light/portfolio-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/links/dark/portfolio.svg"><img src="assets/links/light/portfolio.svg" alt="See my portfolio" align="top"></picture></a><a href="mailto:hello@destine.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/dark/email.svg"><img src="assets/links/light/email.svg" alt="Email me" align="top"></picture></a><a href="https://www.destine.dev/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/dark/resume.svg"><img src="assets/links/light/resume.svg" alt="Résumé" align="top"></picture></a><a href="https://linkedin.com/in/jonathandestinec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/dark/linkedin.svg"><img src="assets/links/light/linkedin.svg" alt="LinkedIn" align="top"></picture></a><a href="https://x.com/destine0_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/dark/x.svg"><img src="assets/links/light/x.svg" alt="X" align="top"></picture></a>
+</p>
 
-I'm a passionate **Web Developer** currently diving deep into the world of **Backend Development**. I love building scalable and efficient systems while exploring new technologies. When I'm not coding, you'll find me engrossed in horror stories, gazing at the stars, or enjoying the beauty of nature.
+<p>
+<a href="https://www.destine.dev/works"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/works.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/works.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/works.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/works.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/works.svg">
+    <img src="assets/desktop/light/works.svg" alt="Works" width="100%" align="top">
+  </picture></a>
+<a href="https://www.destine.dev/work/huddle"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/huddle.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/huddle.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/huddle.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/huddle.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/huddle.svg">
+    <img src="assets/desktop/light/huddle.svg" alt="Huddle: communities run events and get paid for them. Live." width="100%" align="top">
+  </picture></a>
+<a href="https://www.destine.dev/work/agrohub"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/agrohub.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/agrohub.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/agrohub.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/agrohub.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/agrohub.svg">
+    <img src="assets/desktop/light/agrohub.svg" alt="AgroHub: farmer cooperatives sell together, from their phones. In progress." width="100%" align="top">
+  </picture></a>
+<a href="https://www.destine.dev/work/royal-beads-edo"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/royal-beads-edo.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/royal-beads-edo.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/royal-beads-edo.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/royal-beads-edo.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/royal-beads-edo.svg">
+    <img src="assets/desktop/light/royal-beads-edo.svg" alt="Royal Beads Edo: coral beads, tried on before they’re bought. AI capstone." width="100%" align="top">
+  </picture></a>
+<a href="https://www.destine.dev/work/melissa-branded"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/melissa-branded.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/melissa-branded.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/melissa-branded.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/melissa-branded.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/melissa-branded.svg">
+    <img src="assets/desktop/light/melissa-branded.svg" alt="Melissa Branded: branding prices, before the budget talk. Group capstone." width="100%" align="top">
+  </picture></a>
+<a href="https://www.destine.dev/work/skyflo-cafe"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/skyflo-cafe.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/skyflo-cafe.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/skyflo-cafe.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/skyflo-cafe.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/skyflo-cafe.svg">
+    <img src="assets/desktop/light/skyflo-cafe.svg" alt="Skyflo Café: a café menu that turns into a WhatsApp order. Client work." width="100%" align="top">
+  </picture></a>
+<a href="https://www.destine.dev/works"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/all-works.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/all-works.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/all-works.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/all-works.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/all-works.svg">
+    <img src="assets/desktop/light/all-works.svg" alt="All works, pet projects &amp; experiments" width="100%" align="top">
+  </picture></a>
+</p>
 
----
-
-### 🛠️ Tech Stack
-
-Here are some of the technologies I work with:
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-### 🌱 Currently Learning
-
-- **Node.js/Express.js**: Building robust backend systems.
-- Exploring advanced concepts in **Database Management** and **API Design**.
-
----
-
-### 📫 Let's Connect
-
-I'm always open to collaborating on exciting projects or discussing tech. Feel free to reach out!
-
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/destine0_)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/oxleaff)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathandestine@gmail.com)
-[![Download CV](https://img.shields.io/badge/Download_CV-6DB33F?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://1drv.ms/b/c/cf33cefa257283b6/ETjGo7J6AOZNqrrGo7YeqcQBXM46WfEXdd1Mj3sUtQLtww)
-
----
-
-### 🎯 Current Focus
-
-I'm currently focused on mastering **Backend Development** and building scalable applications using **Node.js**, **Express.js**, and **MongoDB**.
-
----
-
-### 🎨 Fun Facts About Me
-
-- I love **horror stories** – the spookier, the better!
-- I'm fascinated by **space** and the mysteries of the universe.
-- Music is my constant companion, and I enjoy exploring different genres.
-- Nature inspires me, and I love spending time outdoors.
-
----
-
-### 📊 GitHub Stats
-
-![Destine's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jonathandestinec&show_icons=true&theme=radical&hide_border=true&bg_color=1F1F1F&title_color=8A2BE2&icon_color=8A2BE2&text_color=FFFFFF)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jonathandestinec&layout=compact&theme=radical&hide_border=true&bg_color=1F1F1F&title_color=8A2BE2&text_color=FFFFFF)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=jonathandestinec&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jonathandestinec&theme=radical&hide_border=true&bg_color=1F1F1F&color=8A2BE2&line=8A2BE2&point=FFFFFF)
-
----
-
-### 🏆 GitHub Achievements
-
-![Achievements](https://github-profile-trophy.vercel.app/?username=jonathandestinec&theme=radical&no-frame=true&row=2&column=4)
-
----
-
-### ⏳ Weekly Development Breakdown
-
-[![WakaTime](https://github-readme-stats.vercel.app/api/wakatime?username=jonathandestinec&theme=radical&hide_border=true&bg_color=1F1F1F&title_color=8A2BE2&text_color=FFFFFF)](https://wakatime.com/@jonathandestinec)
-
----
-
-### 🎵 Now Playing
-
-[![Spotify](https://spotify-now-playing-readme.vercel.app/api/spotify?background_color=1F1F1F&border_color=8A2BE2)](https://open.spotify.com/user/your-spotify-id)
-
----
-
-### 😂 Random Joke
-
-![Jokes Card](https://readme-jokes.vercel.app/api?theme=radical)
-
----
-
-### 💜 Let's Build Something Amazing
-
-Feel free to explore my repositories, and don't hesitate to reach out if you'd like to collaborate or just chat about tech, space, or horror stories! 😊
+<p>
+<a href="https://www.destine.dev/stack"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/stack.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/stack.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/stack.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/stack.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/stack.svg">
+    <img src="assets/desktop/light/stack.svg" alt="Stack: Next.js, React, TypeScript, Tailwind CSS, Node.js, Bun, PostgreSQL, Prisma, n8n, Docker" width="100%" align="top">
+  </picture></a>
+<a href="https://www.destine.dev"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/phone/dark/away.svg">
+    <source media="(max-width: 543px)" srcset="assets/phone/light/away.svg">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/tablet/dark/away.svg">
+    <source media="(max-width: 1011px)" srcset="assets/tablet/light/away.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/desktop/dark/away.svg">
+    <img src="assets/desktop/light/away.svg" alt="Away from code: horror stories, space, music and the outdoors." width="100%" align="top">
+  </picture></a>
+</p>
